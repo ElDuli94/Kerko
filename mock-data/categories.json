@@ -1,0 +1,222 @@
+{
+  "categories": [
+    {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "nameLocal": "Torget",
+      "icon": "🏪",
+      "subcategories": [
+        {
+          "id": "electronics",
+          "name": "Electronics",
+          "nameLocal": "Elektronikk"
+        },
+        {
+          "id": "clothing",
+          "name": "Clothing & Accessories",
+          "nameLocal": "Klær og tilbehør"
+        },
+        {
+          "id": "furniture",
+          "name": "Furniture & Home",
+          "nameLocal": "Møbler og hjem"
+        },
+        {
+          "id": "sports",
+          "name": "Sports & Recreation",
+          "nameLocal": "Sport og fritid"
+        },
+        {
+          "id": "hobby",
+          "name": "Hobby & Collectibles",
+          "nameLocal": "Hobby og samleobjekter"
+        },
+        {
+          "id": "services",
+          "name": "Services",
+          "nameLocal": "Tjenester"
+        }
+      ]
+    },
+    {
+      "id": "cars",
+      "name": "Cars",
+      "nameLocal": "Biler",
+      "icon": "🚗",
+      "subcategories": [
+        {
+          "id": "sedan",
+          "name": "Sedan",
+          "nameLocal": "Sedan"
+        },
+        {
+          "id": "suv",
+          "name": "SUV",
+          "nameLocal": "SUV"
+        },
+        {
+          "id": "hatchback",
+          "name": "Hatchback",
+          "nameLocal": "Hatchback"
+        },
+        {
+          "id": "coupe",
+          "name": "Coupe",
+          "nameLocal": "Coupe"
+        },
+        {
+          "id": "convertible",
+          "name": "Convertible",
+          "nameLocal": "Cabriolet"
+        },
+        {
+          "id": "wagon",
+          "name": "Wagon",
+          "nameLocal": "Kombi"
+        }
+      ]
+    },
+    {
+      "id": "motorcycles",
+      "name": "Motorcycles",
+      "nameLocal": "MC",
+      "icon": "🏍️",
+      "subcategories": [
+        {
+          "id": "naked",
+          "name": "Naked",
+          "nameLocal": "Naken"
+        },
+        {
+          "id": "sport",
+          "name": "Sport",
+          "nameLocal": "Sport"
+        },
+        {
+          "id": "touring",
+          "name": "Touring",
+          "nameLocal": "Touring"
+        },
+        {
+          "id": "cruiser",
+          "name": "Cruiser",
+          "nameLocal": "Cruiser"
+        },
+        {
+          "id": "enduro",
+          "name": "Enduro",
+          "nameLocal": "Enduro"
+        },
+        {
+          "id": "scooter",
+          "name": "Scooter",
+          "nameLocal": "Scooter"
+        }
+      ]
+    },
+    {
+      "id": "boats",
+      "name": "Boats",
+      "nameLocal": "Båter",
+      "icon": "⛵",
+      "subcategories": [
+        {
+          "id": "sailboat",
+          "name": "Sailboat",
+          "nameLocal": "Seilbåt"
+        },
+        {
+          "id": "motorboat",
+          "name": "Motorboat",
+          "nameLocal": "Motorbåt"
+        },
+        {
+          "id": "yacht",
+          "name": "Yacht",
+          "nameLocal": "Yacht"
+        },
+        {
+          "id": "fishing",
+          "name": "Fishing Boat",
+          "nameLocal": "Fiskebåt"
+        },
+        {
+          "id": "inflatable",
+          "name": "Inflatable",
+          "nameLocal": "Gummibåt"
+        }
+      ]
+    },
+    {
+      "id": "real-estate",
+      "name": "Real Estate",
+      "nameLocal": "Eiendom",
+      "icon": "🏠",
+      "subcategories": [
+        {
+          "id": "apartment",
+          "name": "Apartment",
+          "nameLocal": "Leilighet"
+        },
+        {
+          "id": "house",
+          "name": "House",
+          "nameLocal": "Hus"
+        },
+        {
+          "id": "commercial",
+          "name": "Commercial",
+          "nameLocal": "Næringslokaler"
+        },
+        {
+          "id": "vacation",
+          "name": "Vacation Home",
+          "nameLocal": "Fritidsbolig"
+        },
+        {
+          "id": "land",
+          "name": "Land",
+          "nameLocal": "Tomt"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "name": "Jobs",
+      "nameLocal": "Jobber",
+      "icon": "💼",
+      "subcategories": [
+        {
+          "id": "it",
+          "name": "IT & Technology",
+          "nameLocal": "IT og teknologi"
+        },
+        {
+          "id": "finance",
+          "name": "Finance & Banking",
+          "nameLocal": "Finans og bank"
+        },
+        {
+          "id": "healthcare",
+          "name": "Healthcare",
+          "nameLocal": "Helse"
+        },
+        {
+          "id": "education",
+          "name": "Education",
+          "nameLocal": "Utdanning"
+        },
+        {
+          "id": "sales",
+          "name": "Sales & Marketing",
+          "nameLocal": "Salg og markedsføring"
+        },
+        {
+          "id": "construction",
+          "name": "Construction",
+          "nameLocal": "Byggebransjen"
+        }
+      ]
+    }
+  ]
+}

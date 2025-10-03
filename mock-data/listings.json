@@ -1,0 +1,833 @@
+{
+  "listings": [
+    {
+      "id": "1",
+      "title": "2019 BMW X5 xDrive30d",
+      "category": "cars",
+      "subcategory": "suv",
+      "price": 45000,
+      "currency": "EUR",
+      "location": "Belgrade, Serbia",
+      "description": "Excellent condition BMW X5 with full service history. Low mileage, one owner. Perfect for family trips.",
+      "images": [
+        "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+        "https://images.unsplash.com/photo-1549317336-206569e8475c?w=800",
+        "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800"
+      ],
+      "specifications": {
+        "brand": "BMW",
+        "model": "X5",
+        "year": 2019,
+        "mileage": 45000,
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine": "3.0L",
+        "color": "Black",
+        "owners": 1,
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user1",
+        "name": "Marko Petrović",
+        "phone": "+381 60 123 4567",
+        "email": "marko@example.com",
+        "rating": 4.8,
+        "verified": true
+      },
+      "createdAt": "2024-01-15T10:30:00Z",
+      "updatedAt": "2024-01-15T10:30:00Z",
+      "featured": true,
+      "views": 245
+    },
+    {
+      "id": "2",
+      "title": "Modern 3-bedroom apartment in Zagreb center",
+      "category": "real-estate",
+      "subcategory": "apartment",
+      "price": 280000,
+      "currency": "EUR",
+      "location": "Zagreb, Croatia",
+      "description": "Beautiful modern apartment in the heart of Zagreb. Recently renovated with high-quality materials. Close to all amenities.",
+      "images": [
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800",
+        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=800",
+        "https://images.unsplash.com/photo-1560448204-5e3fd8d1b3b1?w=800"
+      ],
+      "specifications": {
+        "type": "Apartment",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "area": 95,
+        "floor": 4,
+        "totalFloors": 8,
+        "yearBuilt": 2015,
+        "condition": "Excellent",
+        "furnished": "Semi-furnished",
+        "parking": true,
+        "elevator": true,
+        "balcony": true
+      },
+      "seller": {
+        "id": "user2",
+        "name": "Ana Kovačević",
+        "phone": "+385 91 234 5678",
+        "email": "ana@example.com",
+        "rating": 4.9,
+        "verified": true
+      },
+      "createdAt": "2024-01-14T14:20:00Z",
+      "updatedAt": "2024-01-14T14:20:00Z",
+      "featured": false,
+      "views": 189
+    },
+    {
+      "id": "3",
+      "title": "Yamaha MT-07 2022 - Low mileage",
+      "category": "motorcycles",
+      "subcategory": "naked",
+      "price": 8500,
+      "currency": "EUR",
+      "location": "Sarajevo, Bosnia",
+      "description": "Perfect condition Yamaha MT-07 with only 2000km. Always garaged, never dropped. Full service history available.",
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+        "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800"
+      ],
+      "specifications": {
+        "brand": "Yamaha",
+        "model": "MT-07",
+        "year": 2022,
+        "mileage": 2000,
+        "engine": "689cc",
+        "power": "74 HP",
+        "color": "Blue",
+        "condition": "Like new",
+        "owners": 1
+      },
+      "seller": {
+        "id": "user3",
+        "name": "Dženan Hadžić",
+        "phone": "+387 61 345 6789",
+        "email": "dzenan@example.com",
+        "rating": 4.7,
+        "verified": true
+      },
+      "createdAt": "2024-01-13T09:15:00Z",
+      "updatedAt": "2024-01-13T09:15:00Z",
+      "featured": true,
+      "views": 156
+    },
+    {
+      "id": "4",
+      "title": "Senior Frontend Developer - Remote",
+      "category": "jobs",
+      "subcategory": "it",
+      "price": 4000,
+      "currency": "EUR",
+      "location": "Remote / Belgrade, Serbia",
+      "description": "We are looking for an experienced Frontend Developer to join our growing team. Work with React, TypeScript, and modern web technologies.",
+      "images": [],
+      "specifications": {
+        "type": "Full-time",
+        "experience": "3+ years",
+        "remote": true,
+        "salary": "3000-5000 EUR",
+        "benefits": ["Health insurance", "Flexible hours", "Learning budget"],
+        "requirements": ["React", "TypeScript", "Next.js", "English"]
+      },
+      "seller": {
+        "id": "company1",
+        "name": "TechCorp Balkans",
+        "phone": "+381 11 234 5678",
+        "email": "jobs@techcorp.com",
+        "rating": 4.6,
+        "verified": true
+      },
+      "createdAt": "2024-01-12T16:45:00Z",
+      "updatedAt": "2024-01-12T16:45:00Z",
+      "featured": false,
+      "views": 89
+    },
+    {
+      "id": "5",
+      "title": "iPhone 14 Pro Max 256GB - Unlocked",
+      "category": "marketplace",
+      "subcategory": "electronics",
+      "price": 950,
+      "currency": "EUR",
+      "location": "Skopje, North Macedonia",
+      "description": "Brand new iPhone 14 Pro Max in Space Black. Still sealed in original packaging. Unlocked for all carriers.",
+      "images": [
+        "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800",
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800"
+      ],
+      "specifications": {
+        "brand": "Apple",
+        "model": "iPhone 14 Pro Max",
+        "storage": "256GB",
+        "color": "Space Black",
+        "condition": "Brand new",
+        "warranty": "1 year",
+        "unlocked": true
+      },
+      "seller": {
+        "id": "user4",
+        "name": "Petar Stojanovski",
+        "phone": "+389 70 456 7890",
+        "email": "petar@example.com",
+        "rating": 4.5,
+        "verified": false
+      },
+      "createdAt": "2024-01-11T11:30:00Z",
+      "updatedAt": "2024-01-11T11:30:00Z",
+      "featured": false,
+      "views": 67
+    },
+    {
+      "id": "6",
+      "title": "Beneteau Oceanis 40 - 2018",
+      "category": "boats",
+      "subcategory": "sailboat",
+      "price": 125000,
+      "currency": "EUR",
+      "location": "Split, Croatia",
+      "description": "Beautiful Beneteau Oceanis 40 in excellent condition. Perfect for coastal cruising. Well maintained with recent upgrades.",
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+        "https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?w=800"
+      ],
+      "specifications": {
+        "brand": "Beneteau",
+        "model": "Oceanis 40",
+        "year": 2018,
+        "length": "12.35m",
+        "beam": "4.2m",
+        "draft": "2.1m",
+        "engine": "Yanmar 40HP",
+        "fuel": "Diesel",
+        "condition": "Excellent",
+        "berths": 6
+      },
+      "seller": {
+        "id": "user5",
+        "name": "Marina Dubrovnik",
+        "phone": "+385 20 123 4567",
+        "email": "marina@dubrovnik.com",
+        "rating": 4.8,
+        "verified": true
+      },
+      "createdAt": "2024-01-10T13:20:00Z",
+      "updatedAt": "2024-01-10T13:20:00Z",
+      "featured": true,
+      "views": 134
+    },
+    {
+      "id": "6",
+      "title": "2022 Yamaha MT-07",
+      "category": "motorcycles",
+      "subcategory": "naked",
+      "price": 8500,
+      "currency": "EUR",
+      "location": "Sarajevo, Bosnia",
+      "description": "Excellent condition Yamaha MT-07 with low mileage. Perfect for city riding and weekend trips. Full service history.",
+      "images": [
+        "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800",
+        "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800"
+      ],
+      "specifications": {
+        "brand": "Yamaha",
+        "model": "MT-07",
+        "year": 2022,
+        "mileage": 8500,
+        "engine": "689cc",
+        "power": "74 HP",
+        "color": "Blue",
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user6",
+        "name": "Dženan Hadžić",
+        "phone": "+387 61 234 567",
+        "email": "dzenan@example.com",
+        "rating": 4.9,
+        "verified": true
+      },
+      "createdAt": "2024-01-12T14:20:00Z",
+      "updatedAt": "2024-01-12T14:20:00Z",
+      "featured": false,
+      "views": 89
+    },
+    {
+      "id": "7",
+      "title": "2020 Honda CBR600RR",
+      "category": "motorcycles",
+      "subcategory": "sport",
+      "price": 12000,
+      "currency": "EUR",
+      "location": "Belgrade, Serbia",
+      "description": "High-performance sport bike in perfect condition. Track ready with aftermarket exhaust and suspension upgrades.",
+      "images": [
+        "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800",
+        "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800"
+      ],
+      "specifications": {
+        "brand": "Honda",
+        "model": "CBR600RR",
+        "year": 2020,
+        "mileage": 12000,
+        "engine": "599cc",
+        "power": "118 HP",
+        "color": "Red",
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user7",
+        "name": "Petar Stojanovski",
+        "phone": "+389 70 345 678",
+        "email": "petar@example.com",
+        "rating": 4.7,
+        "verified": true
+      },
+      "createdAt": "2024-01-10T09:15:00Z",
+      "updatedAt": "2024-01-10T09:15:00Z",
+      "featured": true,
+      "views": 156
+    },
+    {
+      "id": "8",
+      "title": "2018 Beneteau Oceanis 35",
+      "category": "boats",
+      "subcategory": "sailboat",
+      "price": 85000,
+      "currency": "EUR",
+      "location": "Split, Croatia",
+      "description": "Beautiful sailing yacht perfect for coastal cruising. Well maintained with recent upgrades. Ready to sail.",
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800"
+      ],
+      "specifications": {
+        "brand": "Beneteau",
+        "model": "Oceanis 35",
+        "year": 2018,
+        "length": "10.5",
+        "beam": "3.5",
+        "draft": "1.8",
+        "engine": "Yanmar 21HP",
+        "fuel": "Diesel",
+        "berths": "6",
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user8",
+        "name": "Elena Popescu",
+        "phone": "+355 69 456 789",
+        "email": "elena@example.com",
+        "rating": 4.8,
+        "verified": true
+      },
+      "createdAt": "2024-01-08T16:45:00Z",
+      "updatedAt": "2024-01-08T16:45:00Z",
+      "featured": true,
+      "views": 203
+    },
+    {
+      "id": "9",
+      "title": "2021 Jeanneau Sun Odyssey 349",
+      "category": "boats",
+      "subcategory": "sailboat",
+      "price": 95000,
+      "currency": "EUR",
+      "location": "Dubrovnik, Croatia",
+      "description": "Modern sailing yacht with excellent sailing performance. Perfect for family cruising in the Adriatic.",
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800"
+      ],
+      "specifications": {
+        "brand": "Jeanneau",
+        "model": "Sun Odyssey 349",
+        "year": 2021,
+        "length": "10.3",
+        "beam": "3.4",
+        "draft": "1.7",
+        "engine": "Yanmar 21HP",
+        "fuel": "Diesel",
+        "berths": "6",
+        "condition": "Like new"
+      },
+      "seller": {
+        "id": "user9",
+        "name": "Ana Kovačević",
+        "phone": "+381 60 567 890",
+        "email": "ana@example.com",
+        "rating": 4.9,
+        "verified": true
+      },
+      "createdAt": "2024-01-05T11:30:00Z",
+      "updatedAt": "2024-01-05T11:30:00Z",
+      "featured": false,
+      "views": 127
+    },
+    {
+      "id": "10",
+      "title": "2021 Audi A4 Quattro",
+      "category": "cars",
+      "subcategory": "sedan",
+      "price": 32000,
+      "currency": "EUR",
+      "location": "Zagreb, Croatia",
+      "description": "Premium Audi A4 with Quattro all-wheel drive. Excellent condition with full service history.",
+      "images": [
+        "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800",
+        "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800"
+      ],
+      "specifications": {
+        "brand": "Audi",
+        "model": "A4",
+        "year": 2021,
+        "mileage": 28000,
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine": "2.0L TFSI",
+        "color": "Silver",
+        "owners": 1,
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user10",
+        "name": "Ivan Horvat",
+        "phone": "+385 91 234 567",
+        "email": "ivan@example.com",
+        "rating": 4.6,
+        "verified": true
+      },
+      "createdAt": "2024-01-03T08:15:00Z",
+      "updatedAt": "2024-01-03T08:15:00Z",
+      "featured": false,
+      "views": 78
+    },
+    {
+      "id": "11",
+      "title": "2020 Mercedes-Benz C-Class",
+      "category": "cars",
+      "subcategory": "sedan",
+      "price": 38000,
+      "currency": "EUR",
+      "location": "Belgrade, Serbia",
+      "description": "Luxury Mercedes C-Class with premium interior and advanced safety features.",
+      "images": [
+        "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800",
+        "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800"
+      ],
+      "specifications": {
+        "brand": "Mercedes-Benz",
+        "model": "C-Class",
+        "year": 2020,
+        "mileage": 35000,
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine": "2.0L",
+        "color": "Black",
+        "owners": 1,
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user11",
+        "name": "Miloš Jovanović",
+        "phone": "+381 64 345 678",
+        "email": "milos@example.com",
+        "rating": 4.8,
+        "verified": true
+      },
+      "createdAt": "2024-01-01T12:30:00Z",
+      "updatedAt": "2024-01-01T12:30:00Z",
+      "featured": true,
+      "views": 142
+    },
+    {
+      "id": "12",
+      "title": "2019 Volkswagen Golf GTI",
+      "category": "cars",
+      "subcategory": "hatchback",
+      "price": 25000,
+      "currency": "EUR",
+      "location": "Sarajevo, Bosnia",
+      "description": "Sporty Golf GTI with excellent performance and handling. Perfect for enthusiasts.",
+      "images": [
+        "https://images.unsplash.com/photo-1549317336-206569e8475c?w=800",
+        "https://images.unsplash.com/photo-1549317336-206569e8475c?w=800"
+      ],
+      "specifications": {
+        "brand": "Volkswagen",
+        "model": "Golf GTI",
+        "year": 2019,
+        "mileage": 42000,
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine": "2.0L TSI",
+        "color": "Red",
+        "owners": 2,
+        "condition": "Good"
+      },
+      "seller": {
+        "id": "user12",
+        "name": "Adnan Kovačević",
+        "phone": "+387 62 456 789",
+        "email": "adnan@example.com",
+        "rating": 4.5,
+        "verified": true
+      },
+      "createdAt": "2023-12-28T15:45:00Z",
+      "updatedAt": "2023-12-28T15:45:00Z",
+      "featured": false,
+      "views": 95
+    },
+    {
+      "id": "13",
+      "title": "2023 Kawasaki Ninja 650",
+      "category": "motorcycles",
+      "subcategory": "sport",
+      "price": 9500,
+      "currency": "EUR",
+      "location": "Skopje, North Macedonia",
+      "description": "Brand new Kawasaki Ninja 650 with sporty design and excellent performance.",
+      "images": [
+        "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800",
+        "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800"
+      ],
+      "specifications": {
+        "brand": "Kawasaki",
+        "model": "Ninja 650",
+        "year": 2023,
+        "mileage": 500,
+        "engine": "649cc",
+        "power": "68 HP",
+        "color": "Green",
+        "condition": "New"
+      },
+      "seller": {
+        "id": "user13",
+        "name": "Aleksandar Stojanovski",
+        "phone": "+389 71 567 890",
+        "email": "aleksandar@example.com",
+        "rating": 4.9,
+        "verified": true
+      },
+      "createdAt": "2023-12-25T10:20:00Z",
+      "updatedAt": "2023-12-25T10:20:00Z",
+      "featured": true,
+      "views": 167
+    },
+    {
+      "id": "14",
+      "title": "2021 Ducati Monster 821",
+      "category": "motorcycles",
+      "subcategory": "naked",
+      "price": 13500,
+      "currency": "EUR",
+      "location": "Tirana, Albania",
+      "description": "Italian beauty Ducati Monster with powerful engine and stunning design.",
+      "images": [
+        "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800",
+        "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800"
+      ],
+      "specifications": {
+        "brand": "Ducati",
+        "model": "Monster 821",
+        "year": 2021,
+        "mileage": 8500,
+        "engine": "821cc",
+        "power": "109 HP",
+        "color": "Red",
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user14",
+        "name": "Ermal Hoxha",
+        "phone": "+355 68 678 901",
+        "email": "ermal@example.com",
+        "rating": 4.7,
+        "verified": true
+      },
+      "createdAt": "2023-12-22T14:10:00Z",
+      "updatedAt": "2023-12-22T14:10:00Z",
+      "featured": false,
+      "views": 134
+    },
+    {
+      "id": "15",
+      "title": "2019 Bavaria 46 Cruiser",
+      "category": "boats",
+      "subcategory": "sailboat",
+      "price": 125000,
+      "currency": "EUR",
+      "location": "Pula, Croatia",
+      "description": "Spacious Bavaria cruiser perfect for family sailing adventures in the Adriatic.",
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800"
+      ],
+      "specifications": {
+        "brand": "Bavaria",
+        "model": "46 Cruiser",
+        "year": 2019,
+        "length": "14.3",
+        "beam": "4.4",
+        "draft": "2.1",
+        "engine": "Yanmar 40HP",
+        "fuel": "Diesel",
+        "berths": "8",
+        "condition": "Excellent"
+      },
+      "seller": {
+        "id": "user15",
+        "name": "Marin Vuković",
+        "phone": "+385 98 789 012",
+        "email": "marin@example.com",
+        "rating": 4.8,
+        "verified": true
+      },
+      "createdAt": "2023-12-20T09:30:00Z",
+      "updatedAt": "2023-12-20T09:30:00Z",
+      "featured": true,
+      "views": 189
+    },
+    {
+      "id": "16",
+      "title": "2022 Sunseeker Predator 74",
+      "category": "boats",
+      "subcategory": "motorboat",
+      "price": 850000,
+      "currency": "EUR",
+      "location": "Monaco",
+      "description": "Luxury motor yacht with stunning design and premium amenities. Perfect for entertaining.",
+      "images": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800"
+      ],
+      "specifications": {
+        "brand": "Sunseeker",
+        "model": "Predator 74",
+        "year": 2022,
+        "length": "22.5",
+        "beam": "5.6",
+        "draft": "1.8",
+        "engine": "Twin MAN 1200HP",
+        "fuel": "Diesel",
+        "berths": "6",
+        "condition": "Like new"
+      },
+      "seller": {
+        "id": "user16",
+        "name": "Luka Petrović",
+        "phone": "+381 69 890 123",
+        "email": "luka@example.com",
+        "rating": 5.0,
+        "verified": true
+      },
+      "createdAt": "2023-12-18T16:45:00Z",
+      "updatedAt": "2023-12-18T16:45:00Z",
+      "featured": true,
+      "views": 245
+    },
+    {
+      "id": "17",
+      "title": "Luxury penthouse with sea view",
+      "category": "real-estate",
+      "subcategory": "apartment",
+      "price": 650000,
+      "currency": "EUR",
+      "location": "Dubrovnik, Croatia",
+      "description": "Stunning penthouse with panoramic sea views and modern amenities. Perfect for luxury living.",
+      "images": [
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"
+      ],
+      "specifications": {
+        "type": "Penthouse",
+        "rooms": 4,
+        "bathrooms": 3,
+        "area": 180,
+        "floor": 12,
+        "year": 2020,
+        "condition": "Excellent",
+        "features": ["Sea view", "Balcony", "Parking", "Elevator", "Air conditioning"]
+      },
+      "seller": {
+        "id": "user17",
+        "name": "Ana Marić",
+        "phone": "+385 95 901 234",
+        "email": "ana.maric@example.com",
+        "rating": 4.9,
+        "verified": true
+      },
+      "createdAt": "2023-12-15T11:20:00Z",
+      "updatedAt": "2023-12-15T11:20:00Z",
+      "featured": true,
+      "views": 312
+    },
+    {
+      "id": "18",
+      "title": "Modern family house with garden",
+      "category": "real-estate",
+      "subcategory": "house",
+      "price": 420000,
+      "currency": "EUR",
+      "location": "Novi Sad, Serbia",
+      "description": "Beautiful modern house with large garden, perfect for families. Close to schools and amenities.",
+      "images": [
+        "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800",
+        "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"
+      ],
+      "specifications": {
+        "type": "House",
+        "rooms": 5,
+        "bathrooms": 3,
+        "area": 250,
+        "land": 800,
+        "year": 2018,
+        "condition": "Excellent",
+        "features": ["Garden", "Garage", "Fireplace", "Air conditioning", "Security system"]
+      },
+      "seller": {
+        "id": "user18",
+        "name": "Marko Nikolić",
+        "phone": "+381 21 012 345",
+        "email": "marko.nikolic@example.com",
+        "rating": 4.7,
+        "verified": true
+      },
+      "createdAt": "2023-12-12T13:15:00Z",
+      "updatedAt": "2023-12-12T13:15:00Z",
+      "featured": false,
+      "views": 198
+    },
+    {
+      "id": "19",
+      "title": "Senior Frontend Developer",
+      "category": "jobs",
+      "subcategory": "it",
+      "price": 4500,
+      "currency": "EUR",
+      "location": "Remote / Belgrade, Serbia",
+      "description": "Join our innovative tech team as a Senior Frontend Developer. Work with React, TypeScript, and modern web technologies.",
+      "images": [],
+      "specifications": {
+        "type": "Full-time",
+        "experience": "3+ years",
+        "remote": true,
+        "benefits": ["Health insurance", "Flexible hours", "Learning budget", "Stock options"],
+        "requirements": ["React", "TypeScript", "Node.js", "Git"]
+      },
+      "seller": {
+        "id": "user19",
+        "name": "TechCorp Balkans",
+        "phone": "+381 11 123 456",
+        "email": "careers@techcorp.com",
+        "rating": 4.8,
+        "verified": true
+      },
+      "createdAt": "2023-12-10T09:00:00Z",
+      "updatedAt": "2023-12-10T09:00:00Z",
+      "featured": true,
+      "views": 156
+    },
+    {
+      "id": "20",
+      "title": "Marketing Manager",
+      "category": "jobs",
+      "subcategory": "sales",
+      "price": 3200,
+      "currency": "EUR",
+      "location": "Zagreb, Croatia",
+      "description": "Lead our marketing team and drive growth strategies. Experience in digital marketing and team management required.",
+      "images": [],
+      "specifications": {
+        "type": "Full-time",
+        "experience": "5+ years",
+        "remote": false,
+        "benefits": ["Health insurance", "Gym membership", "Company car", "Bonus"],
+        "requirements": ["Marketing degree", "Team leadership", "Digital marketing", "Analytics"]
+      },
+      "seller": {
+        "id": "user20",
+        "name": "Growth Solutions",
+        "phone": "+385 1 234 567",
+        "email": "hr@growthsolutions.hr",
+        "rating": 4.6,
+        "verified": true
+      },
+      "createdAt": "2023-12-08T14:30:00Z",
+      "updatedAt": "2023-12-08T14:30:00Z",
+      "featured": false,
+      "views": 89
+    },
+    {
+      "id": "21",
+      "title": "MacBook Pro M2 14-inch",
+      "category": "marketplace",
+      "subcategory": "electronics",
+      "price": 2200,
+      "currency": "EUR",
+      "location": "Sarajevo, Bosnia",
+      "description": "Like new MacBook Pro M2 with 16GB RAM and 512GB SSD. Perfect for professionals and students.",
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800"
+      ],
+      "specifications": {
+        "brand": "Apple",
+        "model": "MacBook Pro M2",
+        "year": 2023,
+        "condition": "Like new",
+        "warranty": "1 year remaining"
+      },
+      "seller": {
+        "id": "user21",
+        "name": "Amir Hasanović",
+        "phone": "+387 61 345 678",
+        "email": "amir@example.com",
+        "rating": 4.9,
+        "verified": true
+      },
+      "createdAt": "2023-12-05T16:20:00Z",
+      "updatedAt": "2023-12-05T16:20:00Z",
+      "featured": true,
+      "views": 234
+    },
+    {
+      "id": "22",
+      "title": "Designer leather sofa set",
+      "category": "marketplace",
+      "subcategory": "furniture",
+      "price": 1200,
+      "currency": "EUR",
+      "location": "Skopje, North Macedonia",
+      "description": "Beautiful Italian leather sofa set in excellent condition. Perfect for modern living rooms.",
+      "images": [
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+      ],
+      "specifications": {
+        "brand": "Italian Design",
+        "material": "Leather",
+        "color": "Brown",
+        "condition": "Excellent",
+        "pieces": "3-seater + 2 armchairs"
+      },
+      "seller": {
+        "id": "user22",
+        "name": "Elena Stojanovska",
+        "phone": "+389 70 456 789",
+        "email": "elena@example.com",
+        "rating": 4.7,
+        "verified": true
+      },
+      "createdAt": "2023-12-03T10:45:00Z",
+      "updatedAt": "2023-12-03T10:45:00Z",
+      "featured": false,
+      "views": 67
+    }
+  ]
+}
